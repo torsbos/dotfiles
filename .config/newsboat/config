@@ -1,0 +1,10 @@
+bind-key j down
+bind-key k up
+bind-key l open
+bind-key h quit
+bind-key U show-urls
+
+macro , open-in-browser
+macro v set browser "mpv"; open-in-browser; set browser firefox
+
+include /usr/share/doc/newsboat/contrib/colorschemes/monochrome
