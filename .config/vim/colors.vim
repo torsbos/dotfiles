@@ -1,7 +1,10 @@
 set termguicolors
 
-set laststatus=2
-let g:tokyonight_enable_italic = 1
-let g:lightline = {'colorscheme' : 'tokyonight'}
+"set laststatus=2
+"let g:tokyonight_enable_italic = 1
+"let g:tokyonight_style = 'storm'
+"let g:lightline = {'colorscheme' : 'selenized_light'}
 
-colo tokyonight
+"colorscheme tokyonight
+colorscheme delek
+"set background=light

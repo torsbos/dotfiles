@@ -19,7 +19,7 @@ seat * hide_cursor 3000
 #output * bg ~/Pictures/a-cell-tower.png fill
 
 
-#output * bg #a45454 solid_color
+output * bg #858585 solid_color
 # Read `man 5 sway-bar` for more information about this section.
 
 bar {
@@ -242,7 +242,9 @@ bindsym $mod+r mode "resize"
     bindsym Print exec grim
 
 exec pipewire &
+exec wireplumber &
 exec kanata &
 exec gammastep &
+exec dbus-daemon --session --address=unix:path=/run/user/1000/bus &
 
 include /etc/sway/config.d/*
