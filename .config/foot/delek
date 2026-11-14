@@ -1,0 +1,25 @@
+[main]
+initial-color-theme=light
+
+[colors-light]
+cursor=ffffff 000000
+background= ffffff
+foreground= 000000
+
+regular0=   ffffff
+regular1=   0000ff
+regular2=   00cd00
+regular3=   cd00cd
+regular4=   008b8b
+regular5=   0000ff
+regular6=   ff1493
+regular7=   bcbcbc
+
+bright0=    ee0000
+bright1=    0000ff
+bright2=    00cd00
+bright3=    cd00cd
+bright4=    008b8b
+bright5=    0000ff
+bright6=    ff1493
+bright7=    000000
