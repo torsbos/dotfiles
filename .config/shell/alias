@@ -1,4 +1,4 @@
-alias ls='ls -lAh --group-directories --color=always'
+alias l='ls -lAh --group-directories --color=always'
 alias e=vim
 
 alias ins='sudo xbps-install -S'
@@ -12,6 +12,6 @@ alias rss='newsboat'
 
 kindle() {
 
-    scp -P 2222 $1 root@192.168.0.43:/mnt/us/documents/books
+    scp -P 2222 "$1" root@192.168.0.43:/mnt/us/documents/books
 
 }
