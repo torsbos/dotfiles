@@ -5,12 +5,16 @@
 # Read `man 5 sway` for a complete reference.
 
 
-default_border pixel 0
-gaps inner 6
-gaps outer 2
-smart_gaps on
+default_border pixel 1
+gaps inner 0
+gaps outer 0
+#smart_gaps on
 
 seat * hide_cursor 3000
+
+#seat * xcursor_theme plan9 16
+
+font JetBrains Mono 11
 
 #colors
 
@@ -30,7 +34,7 @@ bar {
     colors {
         statusline #ffffff
         background #323232
-        focused_workspace #bd5636 #bd5636 #ffffff
+        focused_workspace #858585 #858585 #ffffff
         inactive_workspace #323232 #323232 #ffffff
     }
 }
@@ -48,7 +52,7 @@ set $right l
 # Your preferred terminal emulator
 set $term foot
 # Your preferred application launcher
-set $menu wmenu-run
+set $menu wmenu-run -b -l 5 -i -M 858585 -S 858585
 
 ### Idle configuration
 #
@@ -73,6 +77,7 @@ input type:touchpad {
 
 input type:keyboard {
     xkb_layout "se"
+    xkb_variant "nodeadkeys"
 }
 
 # You can also configure each device individually.
@@ -92,7 +97,18 @@ input type:keyboard {
     # Start your launcher
     bindsym $mod+p exec $menu
 
+    # suspend and lock
     bindsym $mod+Shift+z exec "loginctl suspend"
+
+    # mounter, custom script
+    bindsym $mod+Shift+m exec "mounter -m"
+    bindsym $mod+Shift+u exec "mounter -u"
+    bindsym $mod+b bar mode dock
+    bindsym $mod+i bar mode invisible
+
+    # bookmarker, custom script
+    bindsym $mod+Shift+b exec "bookmarker.sh -a"
+    bindsym $mod+Shift+o exec "bookmarker.sh -o"
 
     # Drag floating windows by holding down $mod and left mouse button.
     # Resize them with right mouse button + $mod.
