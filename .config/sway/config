@@ -5,10 +5,10 @@
 # Read `man 5 sway` for a complete reference.
 
 
-default_border pixel 1
-gaps inner 0
-gaps outer 0
-#smart_gaps on
+default_border pixel 0
+gaps inner 2
+gaps outer 2
+smart_gaps on
 
 seat * hide_cursor 3000
 
