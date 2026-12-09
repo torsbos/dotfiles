@@ -1,8 +1,7 @@
-default-timeout=5000
-
 background-color=#ffffff
 border-color=#000000
 text-color=#000000
+font=JetBrains Mono 12
 
 [mode=do-not-disturb]
 invisible=1
