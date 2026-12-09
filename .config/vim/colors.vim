@@ -1,10 +1,15 @@
+colo gruvbox
+syntax on
 set termguicolors
+set background=dark
 
-"set laststatus=2
-"let g:tokyonight_enable_italic = 1
-"let g:tokyonight_style = 'storm'
-"let g:lightline = {'colorscheme' : 'selenized_light'}
+highlight Comment cterm=italic gui=italic
+highlight Keyword cterm=italic gui=italic
+highlight Statement cterm=italic gui=italic
+highlight Type cterm=italic gui=italic
+highlight StorageClass cterm=italic gui=italic
 
-"colorscheme tokyonight
-colorscheme delek
-"set background=light
+
+highlight markdownItalic cterm=italic gui=italic
+highlight markdownItalicDelimiter cterm=italic gui=italic
+
