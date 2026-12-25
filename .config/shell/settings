@@ -1,6 +1,14 @@
-set -o vi
-PS1='% '
+PS1='\w $ '
 
 eval "$(fzf --bash)"
+
+export HISTFILE=~/.cache/shell/histfile
 export HISTCONTROL=ignoreboth
 export DBUS_SESSION_BUS_ADDRESS=unix:path=/run/user/1000/bus
+export PATH="$PATH:~/dev/scripts"
+
+export EDITOR="emacsclient -t -a ''"
+export VISUAL="emacsclient -c -a 'emacs'"
+export PAGER=less
+export BROWSER=firefox
+
