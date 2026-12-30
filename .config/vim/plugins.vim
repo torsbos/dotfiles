@@ -17,3 +17,4 @@ endfunction
 call s:ensure('junegunn/fzf')
 call s:ensure('junegunn/fzf.vim')
 call s:ensure('vimwiki/vimwiki')
+call s:ensure('mg979/vim-visual-multi')
